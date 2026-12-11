@@ -201,7 +201,7 @@ We write often — about AI, cybersecurity and software engineering, and what in
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://nodalstudio.io/blog/how-to-evaluate-rag/"><img src="https://raw.githubusercontent.com/NodalStudio/.github/main/profile/assets/blog/how-to-evaluate-rag-61af6c1f.webp" width="100%" alt="How to evaluate a RAG system: five measurements before production"></a>
+<a href="https://nodalstudio.io/blog/how-to-evaluate-rag/"><img src="https://raw.githubusercontent.com/NodalStudio/.github/main/profile/assets/blog/how-to-evaluate-rag-0065e0bd.webp" width="100%" alt="How to evaluate a RAG system: five measurements before production"></a>
 <p><sub>DEC&nbsp;9,&nbsp;2026&nbsp;· AI&nbsp;&amp;&nbsp;AUTOMATION</sub></p>
 <p><a href="https://nodalstudio.io/blog/how-to-evaluate-rag/"><b>How to evaluate a RAG system: five measurements before production</b></a></p>
 <p><sub><a href="https://nodalstudio.io/blog/tag/rag/">#rag</a> <a href="https://nodalstudio.io/blog/tag/llm-evaluation/">#llm&#8209;evaluation</a> <a href="https://nodalstudio.io/blog/tag/accounting/">#accounting</a></sub></p>
